@@ -4,5 +4,8 @@
  > Jupyter is developed in the open on GitHub, through the consensus of the Jupyter community. For more information on our governance approach, please see our Governance Document.
  > All online and in-person interactions and communications directly related to the project are covered by the Jupyter Code of Conduct. This Code of Conduct sets expectations to enable a diverse community of users and contributors to participate in the project with respect and safety.
 
-## [Notebook Widgets](https://jupyter.org/widgets)
+## [Documentation](https://jupyter.org/documentation)
 
+ > A comprehensive list of links to each of the repositories for the Jupyter project
+
+## [Notebook Widgets](https://jupyter.org/widgets)
